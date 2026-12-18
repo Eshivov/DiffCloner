@@ -8,4 +8,4 @@
 - **Таймер 10 дней**: хранит спасенные файлы 10 суток, после чего автоматически стирает их с диска.
 
 ---
-*Publisher: ZoneDiff | Powered by Gemini*
+*Publisher: ZoneDiff | Powered by ZoneDiff*
